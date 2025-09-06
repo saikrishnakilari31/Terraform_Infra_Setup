@@ -1,0 +1,6 @@
+aws_region = "us-east-1"
+azs = ["us-east-1a","us-east-1b"]
+trusted_ip_cidr = "203.0.113.5/32" # replace with your public IP/32
+key_pair_name = "my-ssh-keypair"
+
+rds_master_password = "SuperSecretP@ssw0rd"
